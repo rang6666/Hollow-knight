@@ -1,0 +1,1003 @@
+{
+  "source": "Hollow Knight tk2d Knight",
+  "pixels_per_unit": 64.0,
+  "clips": {
+    "idle": {
+      "display_name": "Idle",
+      "fps": 12.0,
+      "frame_count": 9,
+      "canvas": [
+        61,
+        130
+      ],
+      "source_frames": [
+        "idle_still_020000",
+        "idle_still_020001",
+        "idle_still_020002",
+        "idle_still_020003",
+        "idle_still_020004",
+        "idle_still_020005",
+        "idle_still_020006",
+        "idle_still_020007",
+        "idle_still_020008"
+      ]
+    },
+    "dash": {
+      "display_name": "Dash",
+      "fps": 25.0,
+      "frame_count": 12,
+      "canvas": [
+        192,
+        117
+      ],
+      "source_frames": [
+        "dash_v020001",
+        "dash_v020002",
+        "dash_v020003",
+        "dash_v020004",
+        "dash_v020005",
+        "dash_v020006",
+        "dash_v020007",
+        "dash_v020007",
+        "dash_v020007",
+        "dash_v020007",
+        "dash_v020007",
+        "dash_v020007"
+      ]
+    },
+    "airborne": {
+      "display_name": "Airborne",
+      "fps": 16.0,
+      "frame_count": 12,
+      "canvas": [
+        103,
+        146
+      ],
+      "source_frames": [
+        "jump_01",
+        "jump_02",
+        "jump_03",
+        "jump_04",
+        "jump_05",
+        "jump_06",
+        "fall_01",
+        "fall_02",
+        "fall_03",
+        "fall_04",
+        "fall_05",
+        "fall_06"
+      ]
+    },
+    "slashalt": {
+      "display_name": "SlashAlt",
+      "fps": 20.0,
+      "frame_count": 15,
+      "canvas": [
+        135,
+        133
+      ],
+      "source_frames": [
+        "slash_left_longer0006",
+        "slash_left_longer0007",
+        "slash_left_longer0008",
+        "slash_left_longer0009",
+        "slash_left_longer0009",
+        "slash_left_longer0010",
+        "slash_left_longer0010",
+        "slash_left_longer0010",
+        "slash_left_longer0010",
+        "slash_left_longer0010",
+        "slash_left_longer0010",
+        "slash_left_longer0010",
+        "slash_left_longer0010",
+        "slash_left_longer0010",
+        "slash_left_longer0010"
+      ]
+    },
+    "run": {
+      "display_name": "Run",
+      "fps": 12.0,
+      "frame_count": 13,
+      "canvas": [
+        85,
+        130
+      ],
+      "source_frames": [
+        "idle_to_run0000",
+        "idle_to_run0001",
+        "idle_to_run0002",
+        "idle_to_run0003",
+        "idle_to_run0004",
+        "run0000",
+        "run0001",
+        "run0002",
+        "run0003",
+        "run0004",
+        "run0005",
+        "run0006",
+        "run0007"
+      ]
+    },
+    "slash": {
+      "display_name": "Slash",
+      "fps": 20.0,
+      "frame_count": 15,
+      "canvas": [
+        109,
+        128
+      ],
+      "source_frames": [
+        "slash_left_longer0000",
+        "slash_left_longer0002",
+        "slash_left_longer0003",
+        "slash_left_longer0004",
+        "slash_left_longer0004",
+        "slash_left_longer0005",
+        "slash_left_longer0005",
+        "slash_left_longer0005",
+        "slash_left_longer0005",
+        "slash_left_longer0005",
+        "slash_left_longer0005",
+        "slash_left_longer0005",
+        "slash_left_longer0005",
+        "slash_left_longer0005",
+        "slash_left_longer0005"
+      ]
+    },
+    "slasheffect": {
+      "display_name": "SlashEffect",
+      "fps": 40.0,
+      "frame_count": 6,
+      "canvas": [
+        157,
+        114
+      ],
+      "source_frames": [
+        "slashes_effect0000",
+        "slashes_effect0003",
+        "slashes_effect0001",
+        "slashes_effect0001",
+        "slashes_effect0002",
+        "slashes_effect0002"
+      ]
+    },
+    "slasheffectalt": {
+      "display_name": "SlashEffectAlt",
+      "fps": 40.0,
+      "frame_count": 6,
+      "canvas": [
+        220,
+        110
+      ],
+      "source_frames": [
+        "slashes_effect0004",
+        "slashes_effect0007",
+        "slashes_effect0005",
+        "slashes_effect0005",
+        "slashes_effect0006",
+        "slashes_effect0006"
+      ]
+    },
+    "upslash": {
+      "display_name": "UpSlash",
+      "fps": 20.0,
+      "frame_count": 15,
+      "canvas": [
+        116,
+        131
+      ],
+      "source_frames": [
+        "up_slash0000",
+        "up_slash0001",
+        "up_slash0002",
+        "up_slash0003",
+        "up_slash0003",
+        "up_slash0004",
+        "up_slash0004",
+        "up_slash0004",
+        "up_slash0004",
+        "up_slash0004",
+        "up_slash0004",
+        "up_slash0004",
+        "up_slash0004",
+        "up_slash0004",
+        "up_slash0004"
+      ]
+    },
+    "downslash": {
+      "display_name": "DownSlash",
+      "fps": 20.0,
+      "frame_count": 15,
+      "canvas": [
+        142,
+        130
+      ],
+      "source_frames": [
+        "down_slash_v02000",
+        "down_slash_v02001",
+        "down_slash_v02002",
+        "down_slash_v02003",
+        "down_slash_v02003",
+        "down_slash_v02004",
+        "down_slash_v02004",
+        "down_slash_v02004",
+        "down_slash_v02004",
+        "down_slash_v02004",
+        "down_slash_v02004",
+        "down_slash_v02004",
+        "down_slash_v02004",
+        "down_slash_v02004",
+        "down_slash_v02004"
+      ]
+    },
+    "land": {
+      "display_name": "Land",
+      "fps": 12.0,
+      "frame_count": 3,
+      "canvas": [
+        89,
+        133
+      ],
+      "source_frames": [
+        "land0000",
+        "land0001",
+        "land0002"
+      ]
+    },
+    "upslasheffect": {
+      "display_name": "UpSlashEffect",
+      "fps": 40.0,
+      "frame_count": 6,
+      "canvas": [
+        169,
+        188
+      ],
+      "source_frames": [
+        "up_slash_effect0000_0",
+        "up_slash_effect0002",
+        "up_slash_effect0000",
+        "up_slash_effect0000",
+        "up_slash_effect0001",
+        "up_slash_effect0001"
+      ]
+    },
+    "downslasheffect": {
+      "display_name": "DownSlashEffect",
+      "fps": 40.0,
+      "frame_count": 6,
+      "canvas": [
+        182,
+        209
+      ],
+      "source_frames": [
+        "down_slash_effect0000",
+        "down_slash_effect0003",
+        "down_slash_effect0001",
+        "down_slash_effect0001",
+        "down_slash_effect0002",
+        "down_slash_effect0002"
+      ]
+    },
+    "death": {
+      "display_name": "Death",
+      "fps": 10.0,
+      "frame_count": 18,
+      "canvas": [
+        115,
+        130
+      ],
+      "source_frames": [
+        "death_anim0001",
+        "death_anim0002",
+        "death_anim0003",
+        "death_anim0004",
+        "death_anim0005",
+        "death_anim0006",
+        "death_anim0007",
+        "death_anim0007",
+        "death_anim0008",
+        "death_anim0008",
+        "death_anim0009",
+        "death_anim0009",
+        "death_anim0010",
+        "death_anim0010",
+        "death_anim0011",
+        "death_anim0011",
+        "death_anim0012",
+        "death_anim0012"
+      ]
+    },
+    "recoil": {
+      "display_name": "Recoil",
+      "fps": 24.24242401123047,
+      "frame_count": 8,
+      "canvas": [
+        124,
+        136
+      ],
+      "source_frames": [
+        "stun0000",
+        "stun0000",
+        "stun0001",
+        "stun0001",
+        "stun0002",
+        "stun0003",
+        "stun0004",
+        "stun0004"
+      ]
+    },
+    "fall": {
+      "display_name": "Fall",
+      "fps": 12.0,
+      "frame_count": 6,
+      "canvas": [
+        91,
+        135
+      ],
+      "source_frames": [
+        "fall_01",
+        "fall_02",
+        "fall_03",
+        "fall_04",
+        "fall_05",
+        "fall_06"
+      ]
+    },
+    "dash_effect": {
+      "display_name": "Dash Effect",
+      "fps": 25.0,
+      "frame_count": 8,
+      "canvas": [
+        401,
+        187
+      ],
+      "source_frames": [
+        "dash_effect0000",
+        "dash_effect0001",
+        "dash_effect0002",
+        "dash_effect0003",
+        "dash_effect0004",
+        "dash_effect0005",
+        "dash_effect0006",
+        "dash_effect0007"
+      ]
+    },
+    "wall_slide": {
+      "display_name": "Wall Slide",
+      "fps": 12.0,
+      "frame_count": 4,
+      "canvas": [
+        80,
+        132
+      ],
+      "source_frames": [
+        "wall_slide0000",
+        "wall_slide0001",
+        "wall_slide0002",
+        "wall_slide0003"
+      ]
+    },
+    "sd_charge_ground": {
+      "display_name": "SD Charge Ground",
+      "fps": 20.0,
+      "frame_count": 8,
+      "canvas": [
+        87,
+        127
+      ],
+      "source_frames": [
+        "superdash0000",
+        "superdash0001",
+        "superdash0002",
+        "superdash0003",
+        "superdash0004",
+        "superdash0005",
+        "superdash0006",
+        "superdash0007"
+      ]
+    },
+    "sd_dash": {
+      "display_name": "SD Dash",
+      "fps": 20.0,
+      "frame_count": 4,
+      "canvas": [
+        171,
+        99
+      ],
+      "source_frames": [
+        "superdash0011",
+        "superdash0012",
+        "superdash0013",
+        "superdash0014"
+      ]
+    },
+    "sd_fx_charge": {
+      "display_name": "SD Fx Charge",
+      "fps": 20.0,
+      "frame_count": 16,
+      "canvas": [
+        429,
+        150
+      ],
+      "source_frames": [
+        "charge_v010000",
+        "charge_v010001",
+        "charge_v010002",
+        "charge_v010003",
+        "charge_v010004",
+        "charge_v010005",
+        "charge_v010006",
+        "charge_v010007",
+        "charge_v010008",
+        "charge_v010009",
+        "charge_v010010",
+        "charge_v010011",
+        "charge_v010012",
+        "charge_v010013",
+        "charge_v010014",
+        "charge_v010015"
+      ]
+    },
+    "sd_fx_bling": {
+      "display_name": "SD Fx Bling",
+      "fps": 30.0,
+      "frame_count": 9,
+      "canvas": [
+        226,
+        187
+      ],
+      "source_frames": [
+        "bling0000",
+        "bling0001",
+        "bling0002",
+        "bling0003",
+        "bling0004",
+        "bling0005",
+        "bling0006",
+        "bling0007",
+        "bling0008"
+      ]
+    },
+    "sd_fx_burst": {
+      "display_name": "SD Fx Burst",
+      "fps": 20.0,
+      "frame_count": 6,
+      "canvas": [
+        423,
+        235
+      ],
+      "source_frames": [
+        "dash_burst0000",
+        "dash_burst0001",
+        "dash_burst0002",
+        "dash_burst0003",
+        "dash_burst0004",
+        "dash_burst0005"
+      ]
+    },
+    "quake_antic": {
+      "display_name": "Quake Antic",
+      "fps": 20.0,
+      "frame_count": 5,
+      "canvas": [
+        95,
+        136
+      ],
+      "source_frames": [
+        "quake0000",
+        "quake0001",
+        "quake0003",
+        "quake0005",
+        "quake0006"
+      ]
+    },
+    "quake_fall": {
+      "display_name": "Quake Fall",
+      "fps": 20.0,
+      "frame_count": 3,
+      "canvas": [
+        91,
+        184
+      ],
+      "source_frames": [
+        "quake0008",
+        "quake0009",
+        "quake0010"
+      ]
+    },
+    "quake_land": {
+      "display_name": "Quake Land",
+      "fps": 12.0,
+      "frame_count": 9,
+      "canvas": [
+        92,
+        133
+      ],
+      "source_frames": [
+        "quake0011",
+        "quake0012",
+        "quake0012",
+        "quake0012",
+        "quake0012",
+        "quake0012",
+        "quake0012",
+        "quake0013",
+        "quake0014"
+      ]
+    },
+    "sd_air_brake": {
+      "display_name": "SD Air Brake",
+      "fps": 15.0,
+      "frame_count": 8,
+      "canvas": [
+        109,
+        144
+      ],
+      "source_frames": [
+        "air_break0000",
+        "air_break0001",
+        "air_break0002",
+        "air_break0003",
+        "air_break0004",
+        "jump_04",
+        "jump_05",
+        "jump_06"
+      ]
+    },
+    "sd_wall_charge": {
+      "display_name": "SD Wall Charge",
+      "fps": 20.0,
+      "frame_count": 9,
+      "canvas": [
+        84,
+        126
+      ],
+      "source_frames": [
+        "wall_charge0000",
+        "wall_charge0001",
+        "wall_charge0002",
+        "wall_charge0003",
+        "wall_charge0004",
+        "wall_charge0005",
+        "wall_charge0007",
+        "wall_charge0008",
+        "wall_charge0009"
+      ]
+    },
+    "double_jump": {
+      "display_name": "Double Jump",
+      "fps": 16.0,
+      "frame_count": 8,
+      "canvas": [
+        137,
+        150
+      ],
+      "source_frames": [
+        "double_jump_v020000",
+        "double_jump_v020001",
+        "double_jump_v020002",
+        "double_jump_v020003",
+        "double_jump_v020004",
+        "double_jump_v020005",
+        "double_jump_v020006",
+        "double_jump_v020007"
+      ]
+    },
+    "double_jump_wings_2": {
+      "display_name": "Double Jump Wings 2",
+      "fps": 16.0,
+      "frame_count": 6,
+      "canvas": [
+        103,
+        135
+      ],
+      "source_frames": [
+        "jump_01",
+        "fall_01",
+        "fall_04",
+        "fall_05",
+        "fall_02",
+        "fall_03"
+      ]
+    },
+    "fireball2_cast": {
+      "display_name": "Fireball2 Cast",
+      "fps": 20.0,
+      "frame_count": 6,
+      "canvas": [
+        211,
+        174
+      ],
+      "source_frames": [
+        "cast_level_020000",
+        "cast_level_020001",
+        "cast_level_020002",
+        "cast_level_020003",
+        "cast_level_020004",
+        "cast_level_020008"
+      ]
+    },
+    "na_big_slash": {
+      "display_name": "NA Big Slash",
+      "fps": 20.0,
+      "frame_count": 8,
+      "canvas": [
+        166,
+        129
+      ],
+      "source_frames": [
+        "charge_slash0000",
+        "charge_slash0001",
+        "charge_slash0002",
+        "charge_slash0003",
+        "charge_slash0004",
+        "charge_slash0005",
+        "charge_slash0006",
+        "charge_slash0007"
+      ]
+    },
+    "na_big_slash_effect": {
+      "display_name": "NA Big Slash Effect",
+      "fps": 40.0,
+      "frame_count": 16,
+      "canvas": [
+        469,
+        291
+      ],
+      "source_frames": [
+        "charge_slash_effect0000",
+        "charge_slash_effect0000",
+        "charge_slash_effect0000",
+        "charge_slash_effect0000",
+        "charge_slash_effect0000",
+        "charge_slash_effect0000",
+        "charge_slash_effect0001",
+        "charge_slash_effect0001",
+        "charge_slash_effect0002",
+        "charge_slash_effect0002",
+        "charge_slash_effect0003",
+        "charge_slash_effect0003",
+        "charge_slash_effect0004",
+        "charge_slash_effect0004",
+        "charge_slash_effect0006",
+        "charge_slash_effect0007"
+      ]
+    },
+    "na_charged_effect": {
+      "display_name": "NA Charged Effect",
+      "fps": 20.0,
+      "frame_count": 10,
+      "canvas": [
+        316,
+        294
+      ],
+      "source_frames": [
+        "nail_charge_effect0000",
+        "nail_charge_effect0001",
+        "nail_charge_effect0002",
+        "nail_charge_effect0003",
+        "nail_charge_effect0004",
+        "nail_charge_effect0005",
+        "nail_charge_effect0006",
+        "nail_charge_effect0007",
+        "nail_charge_effect0008",
+        "nail_charge_effect0009"
+      ]
+    },
+    "na_cyclone": {
+      "display_name": "NA Cyclone",
+      "fps": 20.0,
+      "frame_count": 5,
+      "canvas": [
+        207,
+        129
+      ],
+      "source_frames": [
+        "cyclone_slash0003",
+        "cyclone_slash0004",
+        "cyclone_slash0005",
+        "cyclone_slash0006",
+        "cyclone_slash0007"
+      ]
+    },
+    "na_cyclone_end": {
+      "display_name": "NA Cyclone End",
+      "fps": 30.0,
+      "frame_count": 3,
+      "canvas": [
+        113,
+        124
+      ],
+      "source_frames": [
+        "cyclone_slash0008",
+        "cyclone_slash0009",
+        "cyclone_slash0010"
+      ]
+    },
+    "na_cyclone_start": {
+      "display_name": "NA Cyclone Start",
+      "fps": 30.0,
+      "frame_count": 3,
+      "canvas": [
+        143,
+        124
+      ],
+      "source_frames": [
+        "cyclone_slash0000",
+        "cyclone_slash0001",
+        "cyclone_slash0002"
+      ]
+    },
+    "quake_fall_2": {
+      "display_name": "Quake Fall 2",
+      "fps": 20.0,
+      "frame_count": 3,
+      "canvas": [
+        104,
+        186
+      ],
+      "source_frames": [
+        "quake_cast_level_02_shadow0001",
+        "quake_cast_level_02_shadow0002",
+        "quake_cast_level_02_shadow0003"
+      ]
+    },
+    "scream_start": {
+      "display_name": "Scream Start",
+      "fps": 20.0,
+      "frame_count": 2,
+      "canvas": [
+        76,
+        117
+      ],
+      "source_frames": [
+        "cast0001",
+        "cast0003"
+      ]
+    },
+    "scream_2": {
+      "display_name": "Scream 2",
+      "fps": 20.0,
+      "frame_count": 7,
+      "canvas": [
+        305,
+        145
+      ],
+      "source_frames": [
+        "scream_cast_lvl_020001",
+        "scream_cast_lvl_020002",
+        "scream_cast_lvl_020003",
+        "scream_cast_lvl_020004",
+        "scream_cast_lvl_020005",
+        "scream_cast_lvl_020006",
+        "scream_cast_lvl_020007"
+      ]
+    },
+    "sd_break": {
+      "display_name": "SD Break",
+      "fps": 25.0,
+      "frame_count": 5,
+      "canvas": [
+        240,
+        178
+      ],
+      "source_frames": [
+        "superdash_break_effect0000",
+        "superdash_break_effect0001",
+        "superdash_break_effect0002",
+        "superdash_break_effect0003",
+        "superdash_break_effect0004"
+      ]
+    },
+    "sd_trail": {
+      "display_name": "SD Trail",
+      "fps": 20.0,
+      "frame_count": 7,
+      "canvas": [
+        508,
+        340
+      ],
+      "source_frames": [
+        "superdash_effect0000_appear",
+        "superdash_effect0001_appear",
+        "superdash_effect0002_appear",
+        "superdash_effect0003",
+        "superdash_effect0004",
+        "superdash_effect0005",
+        "superdash_effect0006"
+      ]
+    },
+    "sd_trail_end": {
+      "display_name": "SD Trail End",
+      "fps": 20.0,
+      "frame_count": 4,
+      "canvas": [
+        483,
+        279
+      ],
+      "source_frames": [
+        "superdash_effect0007_disipate",
+        "superdash_effect0008_disipate",
+        "superdash_effect0009_disipate",
+        "bling0008"
+      ]
+    },
+    "shadow_dash": {
+      "display_name": "Shadow Dash",
+      "fps": 25.0,
+      "frame_count": 11,
+      "canvas": [
+        293,
+        138
+      ],
+      "source_frames": [
+        "shadow_dash0001",
+        "shadow_dash0002",
+        "shadow_dash0003",
+        "shadow_dash0004",
+        "shadow_dash0005",
+        "shadow_dash0006",
+        "shadow_dash0007",
+        "shadow_dash0007",
+        "shadow_dash0007",
+        "shadow_dash0007",
+        "shadow_dash0007"
+      ]
+    },
+    "shadow_dash_burst": {
+      "display_name": "Shadow Dash Burst",
+      "fps": 20.0,
+      "frame_count": 13,
+      "canvas": [
+        342,
+        175
+      ],
+      "source_frames": [
+        "shadow_dash_trail0000",
+        "shadow_dash_trail0001",
+        "shadow_dash_trail0002",
+        "shadow_dash_trail0003",
+        "shadow_dash_trail0004",
+        "shadow_dash_trail0005",
+        "shadow_dash_trail0006",
+        "shadow_dash_trail0007",
+        "shadow_dash_trail0008",
+        "shadow_dash_trail0009",
+        "shadow_dash_trail0010",
+        "shadow_dash_trail0011",
+        "shadow_dash_trail0012"
+      ]
+    },
+    "shadow_recharge": {
+      "display_name": "Shadow Recharge",
+      "fps": 20.0,
+      "frame_count": 21,
+      "canvas": [
+        195,
+        191
+      ],
+      "source_frames": [
+        "shadow_recharge0000",
+        "shadow_recharge0001",
+        "shadow_recharge0002",
+        "shadow_recharge0003",
+        "shadow_recharge0004",
+        "shadow_recharge0005",
+        "shadow_recharge0006",
+        "shadow_recharge0007",
+        "shadow_recharge0008",
+        "shadow_recharge0009",
+        "shadow_recharge0010",
+        "shadow_recharge0011",
+        "shadow_recharge0012",
+        "shadow_recharge0013",
+        "shadow_recharge0014",
+        "shadow_recharge0015",
+        "shadow_recharge0016",
+        "shadow_recharge0017",
+        "shadow_recharge0018",
+        "shadow_recharge0019",
+        "shadow_recharge0020"
+      ]
+    },
+    "cyclone_effect": {
+      "display_name": "Cyclone Effect",
+      "fps": 20.0,
+      "frame_count": 5,
+      "canvas": [
+        516,
+        94
+      ],
+      "source_frames": [
+        "cyclone_slash_effect0003",
+        "cyclone_slash_effect0004",
+        "cyclone_slash_effect0005",
+        "cyclone_slash_effect0006",
+        "cyclone_slash_effect0007"
+      ]
+    },
+    "cyclone_effect_end": {
+      "display_name": "Cyclone Effect End",
+      "fps": 20.0,
+      "frame_count": 1,
+      "canvas": [
+        471,
+        84
+      ],
+      "source_frames": [
+        "cyclone_slash_effect0008"
+      ]
+    },
+    "walljump": {
+      "display_name": "Walljump",
+      "fps": 24.0,
+      "frame_count": 9,
+      "canvas": [
+        117,
+        142
+      ],
+      "source_frames": [
+        "wall_jump0000",
+        "wall_jump0001",
+        "wall_jump0002",
+        "jump_04",
+        "jump_04",
+        "jump_05",
+        "jump_05",
+        "jump_06",
+        "jump_06"
+      ]
+    },
+    "walljump_puff": {
+      "display_name": "Walljump Puff",
+      "fps": 20.0,
+      "frame_count": 6,
+      "canvas": [
+        208,
+        163
+      ],
+      "source_frames": [
+        "wall_puff0000",
+        "wall_puff0001",
+        "wall_puff0002",
+        "wall_puff0003",
+        "wall_puff0004",
+        "wall_puff0005"
+      ]
+    },
+    "na_dash_slash": {
+      "display_name": "NA Dash Slash",
+      "fps": 20.0,
+      "frame_count": 5,
+      "canvas": [
+        245,
+        127
+      ],
+      "source_frames": [
+        "dash_slash0002",
+        "dash_slash0003",
+        "dash_slash0004",
+        "dash_slash0005",
+        "dash_slash0006"
+      ]
+    },
+    "na_dash_slash_effect": {
+      "display_name": "NA Dash Slash Effect",
+      "fps": 20.0,
+      "frame_count": 7,
+      "canvas": [
+        683,
+        134
+      ],
+      "source_frames": [
+        "dash_slash_effect0002",
+        "dash_slash_effect0003",
+        "dash_slash_effect0004",
+        "dash_slash_effect0005",
+        "dash_slash_effect0006",
+        "dash_slash_effect0007",
+        "dash_slash_effect0008"
+      ]
+    }
+  }
+}

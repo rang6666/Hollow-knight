@@ -1,0 +1,806 @@
+{
+  "source": "Hollow Knight tk2d Radiance Anim",
+  "pixels_per_unit": 64.0,
+  "clips": {
+    "sun_antic": {
+      "display_name": "Sun Antic",
+      "fps": 12.0,
+      "loop_start": 27,
+      "wrap_mode": 1,
+      "frame_count": 32,
+      "canvas": [
+        254,
+        198
+      ],
+      "origin_pixels": [
+        127.0,
+        95.0
+      ],
+      "bounds_world": [
+        -1.984375,
+        -1.609375,
+        1.984375,
+        1.484375
+      ],
+      "source_frames": [
+        "sun_entrance0000",
+        "sun_entrance0001",
+        "sun_entrance0002",
+        "sun_entrance0003",
+        "sun_entrance0004",
+        "sun_entrance0005",
+        "sun_entrance0006",
+        "sun_entrance0007",
+        "sun_entrance0008",
+        "sun_entrance0009",
+        "sun_entrance0010",
+        "sun_entrance0011",
+        "sun_entrance0012",
+        "sun_entrance0013",
+        "sun_entrance0014",
+        "sun_entrance0015",
+        "sun_entrance0016",
+        "sun_entrance0017",
+        "sun_entrance0018",
+        "sun_entrance0019",
+        "sun_entrance0020",
+        "sun_entrance0021",
+        "sun_entrance0022",
+        "sun_entrance0023",
+        "sun_entrance0024",
+        "sun_entrance0025",
+        "sun_entrance0026",
+        "sun_entrance0027",
+        "sun_entrance0028",
+        "sun_entrance0029",
+        "sun_entrance0030",
+        "sun_entrance0031"
+      ]
+    },
+    "idle": {
+      "display_name": "Idle",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 0,
+      "frame_count": 9,
+      "canvas": [
+        841,
+        617
+      ],
+      "origin_pixels": [
+        432.0,
+        495.0
+      ],
+      "bounds_world": [
+        -6.75,
+        -1.90625,
+        6.390625,
+        7.734375
+      ],
+      "source_frames": [
+        "idle0000",
+        "idle0001",
+        "idle0002",
+        "idle0003",
+        "idle0004",
+        "idle0005",
+        "idle0006",
+        "idle0007",
+        "idle0008"
+      ]
+    },
+    "antic": {
+      "display_name": "Antic",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 4,
+      "canvas": [
+        691,
+        595
+      ],
+      "origin_pixels": [
+        357.0,
+        476.0000305175781
+      ],
+      "bounds_world": [
+        -5.578125,
+        -1.8437501192092896,
+        5.218749523162842,
+        7.437500476837158
+      ],
+      "source_frames": [
+        "antic0000",
+        "antic0001",
+        "antic0002",
+        "antic0003"
+      ]
+    },
+    "cast": {
+      "display_name": "Cast",
+      "fps": 12.0,
+      "loop_start": 1,
+      "wrap_mode": 1,
+      "frame_count": 5,
+      "canvas": [
+        877,
+        649
+      ],
+      "origin_pixels": [
+        452.0,
+        448.0000305175781
+      ],
+      "bounds_world": [
+        -7.0625,
+        -3.124999761581421,
+        6.640625,
+        7.000000476837158
+      ],
+      "source_frames": [
+        "cast0000",
+        "cast0001",
+        "cast0002",
+        "cast0003",
+        "cast0004"
+      ]
+    },
+    "tele_out": {
+      "display_name": "Tele Out",
+      "fps": 15.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 5,
+      "canvas": [
+        1080,
+        1104
+      ],
+      "origin_pixels": [
+        540.0,
+        552.0
+      ],
+      "bounds_world": [
+        -8.4375,
+        -8.625,
+        8.4375,
+        8.625
+      ],
+      "source_frames": [
+        "teleport0000",
+        "teleport0001",
+        "teleport0002",
+        "teleport0003",
+        "teleport0004"
+      ]
+    },
+    "tele_in": {
+      "display_name": "Tele In",
+      "fps": 15.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 5,
+      "canvas": [
+        1080,
+        1104
+      ],
+      "origin_pixels": [
+        540.0,
+        552.0
+      ],
+      "bounds_world": [
+        -8.4375,
+        -8.625,
+        8.4375,
+        8.625
+      ],
+      "source_frames": [
+        "teleport0004",
+        "teleport0003",
+        "teleport0002",
+        "teleport0001",
+        "teleport0000"
+      ]
+    },
+    "nail_antic": {
+      "display_name": "Nail Antic",
+      "fps": 30.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 8,
+      "canvas": [
+        116,
+        445
+      ],
+      "origin_pixels": [
+        59.0,
+        216.00001525878906
+      ],
+      "bounds_world": [
+        -0.921875,
+        -3.5625,
+        0.8906249403953552,
+        3.375000238418579
+      ],
+      "source_frames": [
+        "attack_air_spear000",
+        "attack_air_spear001",
+        "attack_air_spear002",
+        "attack_air_spear003",
+        "attack_air_spear004",
+        "attack_air_spear005",
+        "attack_air_spear006",
+        "attack_air_spear007"
+      ]
+    },
+    "nail_fly": {
+      "display_name": "Nail Fly",
+      "fps": 30.0,
+      "loop_start": 0,
+      "wrap_mode": 0,
+      "frame_count": 1,
+      "canvas": [
+        43,
+        425
+      ],
+      "origin_pixels": [
+        21.000001907348633,
+        193.00001525878906
+      ],
+      "bounds_world": [
+        -0.3281250298023224,
+        -3.609375,
+        0.3281250298023224,
+        3.015625238418579
+      ],
+      "source_frames": [
+        "attack_air_spear008"
+      ]
+    },
+    "beam_antic": {
+      "display_name": "Beam Antic",
+      "fps": 20.0,
+      "loop_start": 1,
+      "wrap_mode": 1,
+      "frame_count": 4,
+      "canvas": [
+        113,
+        34
+      ],
+      "origin_pixels": [
+        -0.0,
+        17.000001907348633
+      ],
+      "bounds_world": [
+        0.0,
+        -0.2499999850988388,
+        1.765625,
+        0.2656250298023224
+      ],
+      "source_frames": [
+        "attack_light_beam000",
+        "attack_light_beam001",
+        "attack_light_beam002",
+        "attack_light_beam003"
+      ]
+    },
+    "recover": {
+      "display_name": "Recover",
+      "fps": 12.0,
+      "loop_start": 4,
+      "wrap_mode": 1,
+      "frame_count": 13,
+      "canvas": [
+        841,
+        617
+      ],
+      "origin_pixels": [
+        432.0,
+        495.0
+      ],
+      "bounds_world": [
+        -6.75,
+        -1.90625,
+        6.390625,
+        7.734375
+      ],
+      "source_frames": [
+        "antic0000",
+        "antic0001",
+        "antic0002",
+        "antic0003",
+        "idle0000",
+        "idle0001",
+        "idle0002",
+        "idle0003",
+        "idle0004",
+        "idle0005",
+        "idle0006",
+        "idle0007",
+        "idle0008"
+      ]
+    },
+    "beam": {
+      "display_name": "Beam",
+      "fps": 20.0,
+      "loop_start": 0,
+      "wrap_mode": 0,
+      "frame_count": 4,
+      "canvas": [
+        113,
+        72
+      ],
+      "origin_pixels": [
+        -0.0,
+        35.0
+      ],
+      "bounds_world": [
+        0.0,
+        -0.578125,
+        1.765625,
+        0.546875
+      ],
+      "source_frames": [
+        "attack_light_beam004",
+        "attack_light_beam005",
+        "attack_light_beam006",
+        "attack_light_beam007"
+      ]
+    },
+    "beam_end": {
+      "display_name": "Beam End",
+      "fps": 20.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 6,
+      "canvas": [
+        113,
+        60
+      ],
+      "origin_pixels": [
+        -0.0,
+        31.0
+      ],
+      "bounds_world": [
+        0.0,
+        -0.453125,
+        1.765625,
+        0.484375
+      ],
+      "source_frames": [
+        "attack_light_beam008",
+        "attack_light_beam009",
+        "attack_light_beam010",
+        "attack_light_beam011",
+        "attack_light_beam012",
+        "attack_light_beam000"
+      ]
+    },
+    "spike_floor_antic": {
+      "display_name": "Spike Floor Antic",
+      "fps": 12.0,
+      "loop_start": 2,
+      "wrap_mode": 1,
+      "frame_count": 4,
+      "canvas": [
+        117,
+        87
+      ],
+      "origin_pixels": [
+        58.0,
+        25.0
+      ],
+      "bounds_world": [
+        -0.90625,
+        -0.96875,
+        0.921875,
+        0.390625
+      ],
+      "source_frames": [
+        "attack_ground_spear_base000",
+        "attack_ground_spear_base001",
+        "attack_ground_spear_base002",
+        "attack_ground_spear_base003"
+      ]
+    },
+    "spike_floor_idle": {
+      "display_name": "Spike Floor Idle",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 2,
+      "canvas": [
+        117,
+        112
+      ],
+      "origin_pixels": [
+        58.0,
+        51.0
+      ],
+      "bounds_world": [
+        -0.90625,
+        -0.953125,
+        0.921875,
+        0.796875
+      ],
+      "source_frames": [
+        "attack_ground_spear_base004",
+        "attack_ground_spear_base002"
+      ]
+    },
+    "spike_floor_end": {
+      "display_name": "Spike Floor End",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 5,
+      "canvas": [
+        117,
+        113
+      ],
+      "origin_pixels": [
+        58.0,
+        51.0
+      ],
+      "bounds_world": [
+        -0.90625,
+        -0.96875,
+        0.921875,
+        0.796875
+      ],
+      "source_frames": [
+        "attack_ground_spear_base004",
+        "attack_ground_spear_base003",
+        "attack_ground_spear_base002",
+        "attack_ground_spear_base001",
+        "attack_ground_spear_base000"
+      ]
+    },
+    "spike_up": {
+      "display_name": "Spike Up",
+      "fps": 30.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 7,
+      "canvas": [
+        93,
+        197
+      ],
+      "origin_pixels": [
+        46.0,
+        98.0
+      ],
+      "bounds_world": [
+        -0.71875,
+        -1.546875,
+        0.734375,
+        1.53125
+      ],
+      "source_frames": [
+        "attack_ground_spear000",
+        "attack_ground_spear001",
+        "attack_ground_spear002",
+        "attack_ground_spear003",
+        "attack_ground_spear004",
+        "attack_ground_spear005",
+        "attack_ground_spear006"
+      ]
+    },
+    "spike_down": {
+      "display_name": "Spike Down",
+      "fps": 30.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 4,
+      "canvas": [
+        67,
+        162
+      ],
+      "origin_pixels": [
+        32.0,
+        62.999996185302734
+      ],
+      "bounds_world": [
+        -0.5,
+        -1.546875,
+        0.546875,
+        0.9843749403953552
+      ],
+      "source_frames": [
+        "attack_ground_spear003",
+        "attack_ground_spear002",
+        "attack_ground_spear001",
+        "attack_ground_spear000"
+      ]
+    },
+    "stun": {
+      "display_name": "Stun",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 10,
+      "canvas": [
+        1039,
+        955
+      ],
+      "origin_pixels": [
+        508.0,
+        411.9999694824219
+      ],
+      "bounds_world": [
+        -7.9375,
+        -8.484375,
+        8.296875,
+        6.437499523162842
+      ],
+      "source_frames": [
+        "stun0000",
+        "stun0000",
+        "stun0000",
+        "stun0000",
+        "stun0000",
+        "stun0000",
+        "stun0001",
+        "stun0002",
+        "stun0003",
+        "stun0004"
+      ]
+    },
+    "stun_rise": {
+      "display_name": "Stun Rise",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 5,
+      "canvas": [
+        1039,
+        955
+      ],
+      "origin_pixels": [
+        508.0,
+        411.9999694824219
+      ],
+      "bounds_world": [
+        -7.9375,
+        -8.484375,
+        8.296875,
+        6.437499523162842
+      ],
+      "source_frames": [
+        "stun0004",
+        "stun0003",
+        "stun0002",
+        "stun0001",
+        "stun0000"
+      ]
+    },
+    "nail_end": {
+      "display_name": "Nail End",
+      "fps": 30.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 5,
+      "canvas": [
+        116,
+        445
+      ],
+      "origin_pixels": [
+        59.0,
+        216.00001525878906
+      ],
+      "bounds_world": [
+        -0.921875,
+        -3.5625,
+        0.8906249403953552,
+        3.375000238418579
+      ],
+      "source_frames": [
+        "attack_air_spear004",
+        "attack_air_spear003",
+        "attack_air_spear002",
+        "attack_air_spear001",
+        "attack_air_spear000"
+      ]
+    },
+    "orb_appear": {
+      "display_name": "Orb Appear",
+      "fps": 20.0,
+      "loop_start": 6,
+      "wrap_mode": 1,
+      "frame_count": 10,
+      "canvas": [
+        164,
+        168
+      ],
+      "origin_pixels": [
+        79.0,
+        85.0
+      ],
+      "bounds_world": [
+        -1.234375,
+        -1.296875,
+        1.328125,
+        1.328125
+      ],
+      "source_frames": [
+        "radiance_mage_orb_appear0000",
+        "radiance_mage_orb_appear0001",
+        "radiance_mage_orb_appear0002",
+        "radiance_mage_orb_appear0003",
+        "radiance_mage_orb_appear0004",
+        "radiance_mage_orb_appear0005",
+        "radiance_orb_loop0000",
+        "radiance_orb_loop0001",
+        "radiance_orb_loop0002",
+        "radiance_orb_loop0003"
+      ]
+    },
+    "orb_end": {
+      "display_name": "Orb End",
+      "fps": 20.0,
+      "loop_start": 0,
+      "wrap_mode": 2,
+      "frame_count": 4,
+      "canvas": [
+        496,
+        494
+      ],
+      "origin_pixels": [
+        247.0,
+        246.99998474121094
+      ],
+      "bounds_world": [
+        -3.859375,
+        -3.859375,
+        3.875000238418579,
+        3.859374761581421
+      ],
+      "source_frames": [
+        "radiance_mage_orb_burst0000",
+        "radiance_mage_orb_burst0001",
+        "radiance_mage_orb_burst0002",
+        "radiance_mage_orb_burst0003"
+      ]
+    },
+    "bg_shade_1": {
+      "display_name": "BG Shade 1",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 0,
+      "frame_count": 6,
+      "canvas": [
+        86,
+        128
+      ],
+      "origin_pixels": [
+        43.0,
+        55.0
+      ],
+      "bounds_world": [
+        -0.671875,
+        -1.140625,
+        0.671875,
+        0.859375
+      ],
+      "source_frames": [
+        "FB_shade_01000",
+        "FB_shade_01001",
+        "FB_shade_01002",
+        "FB_shade_01003",
+        "FB_shade_01004",
+        "FB_shade_01005"
+      ]
+    },
+    "bg_shade_2": {
+      "display_name": "BG Shade 2",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 0,
+      "frame_count": 6,
+      "canvas": [
+        83,
+        138
+      ],
+      "origin_pixels": [
+        40.0,
+        64.99999237060547
+      ],
+      "bounds_world": [
+        -0.625,
+        -1.140625,
+        0.671875,
+        1.0156248807907104
+      ],
+      "source_frames": [
+        "FB_shade_02000",
+        "FB_shade_02001",
+        "FB_shade_02002",
+        "FB_shade_02003",
+        "FB_shade_02004",
+        "FB_shade_02005"
+      ]
+    },
+    "bg_shade_3": {
+      "display_name": "BG Shade 3",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 0,
+      "frame_count": 6,
+      "canvas": [
+        86,
+        125
+      ],
+      "origin_pixels": [
+        43.0,
+        64.0
+      ],
+      "bounds_world": [
+        -0.671875,
+        -0.953125,
+        0.671875,
+        1.0
+      ],
+      "source_frames": [
+        "FB_shade_03000",
+        "FB_shade_03001",
+        "FB_shade_03002",
+        "FB_shade_03003",
+        "FB_shade_03004",
+        "FB_shade_03005"
+      ]
+    },
+    "bg_shade_4": {
+      "display_name": "BG Shade 4",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 0,
+      "frame_count": 6,
+      "canvas": [
+        86,
+        117
+      ],
+      "origin_pixels": [
+        43.0,
+        43.999996185302734
+      ],
+      "bounds_world": [
+        -0.671875,
+        -1.140625,
+        0.671875,
+        0.6874999403953552
+      ],
+      "source_frames": [
+        "FB_shade_04000",
+        "FB_shade_04001",
+        "FB_shade_04002",
+        "FB_shade_04003",
+        "FB_shade_04004",
+        "FB_shade_04005"
+      ]
+    },
+    "death": {
+      "display_name": "Death",
+      "fps": 12.0,
+      "loop_start": 0,
+      "wrap_mode": 0,
+      "frame_count": 3,
+      "canvas": [
+        847,
+        796
+      ],
+      "origin_pixels": [
+        438.0,
+        351.9999694824219
+      ],
+      "bounds_world": [
+        -6.84375,
+        -6.9375,
+        6.390625,
+        5.499999523162842
+      ],
+      "source_frames": [
+        "radiant_moth_death000",
+        "radiant_moth_death001",
+        "radiant_moth_death002"
+      ]
+    }
+  }
+}

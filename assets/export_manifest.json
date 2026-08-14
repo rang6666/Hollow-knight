@@ -1,0 +1,813 @@
+{
+  "exported": [
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 3,
+      "source_name": "radiance_death_explode0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\death_explode.png",
+      "width": 319,
+      "height": 391
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 4,
+      "source_name": "Radiance_GG_body0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\body_0.png",
+      "width": 506,
+      "height": 513
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 5,
+      "source_name": "Radiance_GG_slashes0010",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_10.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 6,
+      "source_name": "Radiance_GG_head0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\head_0.png",
+      "width": 310,
+      "height": 364
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 7,
+      "source_name": "Radiance_GG_body0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\body_1.png",
+      "width": 506,
+      "height": 513
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 8,
+      "source_name": "Radiance_GG_arms0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\arms_0.png",
+      "width": 571,
+      "height": 425
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 9,
+      "source_name": "Radiance_GG_tendril0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_1.png",
+      "width": 443,
+      "height": 515
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 10,
+      "source_name": "Radiance_GG_slashes0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_1.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 11,
+      "source_name": "Radiance_GG_arms0002",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\arms_2.png",
+      "width": 571,
+      "height": 425
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 12,
+      "source_name": "Radiance_GG_arms0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\arms_1.png",
+      "width": 571,
+      "height": 425
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 13,
+      "source_name": "Radiance_GG_slashes0008",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_8.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 14,
+      "source_name": "Radiance_GG_tendril0005",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_5.png",
+      "width": 443,
+      "height": 515
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 16,
+      "source_name": "Radiance_GG_tendril0002",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_2.png",
+      "width": 443,
+      "height": 515
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 17,
+      "source_name": "Radiance_GG_slashes0003",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_3.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 18,
+      "source_name": "Radiance_GG_tendril0003",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_3.png",
+      "width": 443,
+      "height": 515
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 19,
+      "source_name": "Radiance_GG_slashes0002",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_2.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 20,
+      "source_name": "Radiance_GG_head0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\head_1.png",
+      "width": 310,
+      "height": 364
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 21,
+      "source_name": "Radiance_GG_slashes0007",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_7.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 22,
+      "source_name": "Radiance_GG_tendril0004",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_4.png",
+      "width": 443,
+      "height": 515
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 24,
+      "source_name": "Radiance_GG_slashes0005",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_5.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 25,
+      "source_name": "Radiance_GG_tendril0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_0.png",
+      "width": 443,
+      "height": 515
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 26,
+      "source_name": "Radiance_GG_slashes0006",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_6.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 27,
+      "source_name": "Radiance_GG_slashes0004",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_4.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 28,
+      "source_name": "Radiance_GG_tendril0006",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_6.png",
+      "width": 443,
+      "height": 515
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 29,
+      "source_name": "Radiance_GG_slashes0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_0.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 30,
+      "source_name": "absolute_radiance_sun_dial_fix",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\sun_dial.png",
+      "width": 832,
+      "height": 832
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Texture2D",
+      "path_id": 31,
+      "source_name": "Radiance_GG_slashes0009",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_9.png",
+      "width": 840,
+      "height": 746
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 49,
+      "source_name": "radiance_death_explode0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\death_explode.png",
+      "width": 283,
+      "height": 391
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 50,
+      "source_name": "Radiance_GG_body0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\body_0.png",
+      "width": 506,
+      "height": 513
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 51,
+      "source_name": "Radiance_GG_slashes0010",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_10.png",
+      "width": 264,
+      "height": 344
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 52,
+      "source_name": "Radiance_GG_head0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\head_0.png",
+      "width": 309,
+      "height": 364
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 53,
+      "source_name": "Radiance_GG_body0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\body_1.png",
+      "width": 506,
+      "height": 513
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 54,
+      "source_name": "Radiance_GG_arms0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\arms_0.png",
+      "width": 568,
+      "height": 425
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 55,
+      "source_name": "Radiance_GG_tendril0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_1.png",
+      "width": 378,
+      "height": 374
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 56,
+      "source_name": "Radiance_GG_slashes0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_1.png",
+      "width": 549,
+      "height": 459
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 57,
+      "source_name": "Radiance_GG_arms0002",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\arms_2.png",
+      "width": 571,
+      "height": 419
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 58,
+      "source_name": "Radiance_GG_arms0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\arms_1.png",
+      "width": 571,
+      "height": 422
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 59,
+      "source_name": "Radiance_GG_slashes0008",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_8.png",
+      "width": 642,
+      "height": 384
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 60,
+      "source_name": "Radiance_GG_tendril0005",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_5.png",
+      "width": 349,
+      "height": 408
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 61,
+      "source_name": "Radiance_GG_tendril0002",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_2.png",
+      "width": 410,
+      "height": 205
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 62,
+      "source_name": "Radiance_GG_slashes0003",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_3.png",
+      "width": 465,
+      "height": 519
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 63,
+      "source_name": "Radiance_GG_tendril0003",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_3.png",
+      "width": 427,
+      "height": 127
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 64,
+      "source_name": "Radiance_GG_slashes0002",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_2.png",
+      "width": 360,
+      "height": 517
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 65,
+      "source_name": "Radiance_GG_head0001",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\head_1.png",
+      "width": 310,
+      "height": 364
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 66,
+      "source_name": "Radiance_GG_slashes0007",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_7.png",
+      "width": 421,
+      "height": 244
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 67,
+      "source_name": "Radiance_GG_tendril0004",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_4.png",
+      "width": 418,
+      "height": 213
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 69,
+      "source_name": "Radiance_GG_slashes0005",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_5.png",
+      "width": 570,
+      "height": 295
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 70,
+      "source_name": "Radiance_GG_tendril0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_0.png",
+      "width": 322,
+      "height": 500
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 71,
+      "source_name": "Radiance_GG_slashes0006",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_6.png",
+      "width": 476,
+      "height": 185
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 72,
+      "source_name": "Radiance_GG_slashes0004",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_4.png",
+      "width": 496,
+      "height": 492
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 73,
+      "source_name": "Radiance_GG_tendril0006",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\tendril_6.png",
+      "width": 311,
+      "height": 396
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 74,
+      "source_name": "Radiance_GG_slashes0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_0.png",
+      "width": 394,
+      "height": 282
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 75,
+      "source_name": "absolute_radiance_sun_dial_fix",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\sun_dial.png",
+      "width": 824,
+      "height": 820
+    },
+    {
+      "source_file": "sharedassets459.assets",
+      "source_type": "Sprite",
+      "path_id": 76,
+      "source_name": "Radiance_GG_slashes0009",
+      "target": "outputs\\RadianceBossDemo\\assets\\boss\\components\\slashes_9.png",
+      "width": 620,
+      "height": 440
+    },
+    {
+      "source_file": "resources.assets",
+      "source_type": "Texture2D",
+      "path_id": 366,
+      "source_name": "light_effect_v02",
+      "target": "outputs\\RadianceBossDemo\\assets\\effects\\light_effect.png",
+      "width": 128,
+      "height": 121
+    },
+    {
+      "source_file": "resources.assets",
+      "source_type": "Texture2D",
+      "path_id": 370,
+      "source_name": "soul_orb_glow0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\effects\\soul_orb_glow.png",
+      "width": 130,
+      "height": 125
+    },
+    {
+      "source_file": "resources.assets",
+      "source_type": "Sprite",
+      "path_id": 2420,
+      "source_name": "sword",
+      "target": "outputs\\RadianceBossDemo\\assets\\effects\\sword.png",
+      "width": 73,
+      "height": 37
+    },
+    {
+      "source_file": "resources.assets",
+      "source_type": "Sprite",
+      "path_id": 3023,
+      "source_name": "light_effect_v02",
+      "target": "outputs\\RadianceBossDemo\\assets\\effects\\light_effect.png",
+      "width": 121,
+      "height": 107
+    },
+    {
+      "source_file": "resources.assets",
+      "source_type": "Sprite",
+      "path_id": 3032,
+      "source_name": "soul_orb_glow0000",
+      "target": "outputs\\RadianceBossDemo\\assets\\effects\\soul_orb_glow.png",
+      "width": 130,
+      "height": 125
+    },
+    {
+      "source_file": "resources.assets",
+      "source_type": "Sprite",
+      "path_id": 3330,
+      "source_name": "knight_icon",
+      "target": "outputs\\RadianceBossDemo\\assets\\player\\knight_icon.png",
+      "width": 69,
+      "height": 74
+    }
+  ],
+  "atlas_probe": [
+    {
+      "path_id": 235,
+      "width": 2048,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_235.png"
+    },
+    {
+      "path_id": 242,
+      "width": 1024,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_242.png"
+    },
+    {
+      "path_id": 256,
+      "width": 256,
+      "height": 512,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_256.png"
+    },
+    {
+      "path_id": 258,
+      "width": 16,
+      "height": 16,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_258.png"
+    },
+    {
+      "path_id": 268,
+      "width": 256,
+      "height": 512,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_268.png"
+    },
+    {
+      "path_id": 277,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_277.png"
+    },
+    {
+      "path_id": 280,
+      "width": 1024,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_280.png"
+    },
+    {
+      "path_id": 282,
+      "width": 1024,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_282.png"
+    },
+    {
+      "path_id": 289,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_289.png"
+    },
+    {
+      "path_id": 295,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_295.png"
+    },
+    {
+      "path_id": 307,
+      "width": 1024,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_307.png"
+    },
+    {
+      "path_id": 316,
+      "width": 1024,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_316.png"
+    },
+    {
+      "path_id": 320,
+      "width": 2048,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_320.png"
+    },
+    {
+      "path_id": 326,
+      "width": 1024,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_326.png"
+    },
+    {
+      "path_id": 327,
+      "width": 2048,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_327.png"
+    },
+    {
+      "path_id": 328,
+      "width": 128,
+      "height": 128,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_328.png"
+    },
+    {
+      "path_id": 329,
+      "width": 2048,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_329.png"
+    },
+    {
+      "path_id": 343,
+      "width": 1024,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_343.png"
+    },
+    {
+      "path_id": 355,
+      "width": 128,
+      "height": 256,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_355.png"
+    },
+    {
+      "path_id": 357,
+      "width": 256,
+      "height": 512,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_357.png"
+    },
+    {
+      "path_id": 358,
+      "width": 512,
+      "height": 512,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_358.png"
+    },
+    {
+      "path_id": 361,
+      "width": 256,
+      "height": 512,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_361.png"
+    },
+    {
+      "path_id": 363,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_363.png"
+    },
+    {
+      "path_id": 372,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_372.png"
+    },
+    {
+      "path_id": 373,
+      "width": 256,
+      "height": 512,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_373.png"
+    },
+    {
+      "path_id": 376,
+      "width": 4096,
+      "height": 4096,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_376.png"
+    },
+    {
+      "path_id": 381,
+      "width": 256,
+      "height": 512,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_381.png"
+    },
+    {
+      "path_id": 383,
+      "width": 1024,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_383.png"
+    },
+    {
+      "path_id": 391,
+      "width": 1024,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_391.png"
+    },
+    {
+      "path_id": 400,
+      "width": 2048,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_400.png"
+    },
+    {
+      "path_id": 407,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_407.png"
+    },
+    {
+      "path_id": 410,
+      "width": 2048,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_410.png"
+    },
+    {
+      "path_id": 413,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_413.png"
+    },
+    {
+      "path_id": 419,
+      "width": 2048,
+      "height": 2048,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_419.png"
+    },
+    {
+      "path_id": 424,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_424.png"
+    },
+    {
+      "path_id": 427,
+      "width": 256,
+      "height": 512,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_427.png"
+    },
+    {
+      "path_id": 432,
+      "width": 512,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_432.png"
+    },
+    {
+      "path_id": 434,
+      "width": 1024,
+      "height": 1024,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_434.png"
+    },
+    {
+      "path_id": 439,
+      "width": 2,
+      "height": 4,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\atlas_probe\\atlas0_439.png"
+    }
+  ],
+  "knight_sprite_probe": [],
+  "hero_text_assets": [
+    {
+      "path_id": 710,
+      "name": "hero_dash",
+      "size": 76,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\hero_text_assets\\hero_dash.bytes"
+    },
+    {
+      "path_id": 743,
+      "name": "hero_wall_jump",
+      "size": 68,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\hero_text_assets\\hero_wall_jump.bytes"
+    },
+    {
+      "path_id": 792,
+      "name": "hero_air_dash",
+      "size": 52,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\hero_text_assets\\hero_air_dash.bytes"
+    },
+    {
+      "path_id": 807,
+      "name": "hero_land_soft",
+      "size": 108,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\hero_text_assets\\hero_land_soft.bytes"
+    },
+    {
+      "path_id": 812,
+      "name": "hero_falling",
+      "size": 2236,
+      "target": "C:\\Users\\chuifeng\\Documents\\Codex\\2026-08-10\\referenced-chatgpt-conversation-this-is-an\\work\\hero_text_assets\\hero_falling.bytes"
+    }
+  ]
+}

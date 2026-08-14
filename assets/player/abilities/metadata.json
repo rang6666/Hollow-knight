@@ -1,0 +1,230 @@
+{
+  "source": "Hollow Knight tk2d hero spell effects",
+  "pixels_per_unit": 64.0,
+  "clips": {
+    "23263_ball_lv2": {
+      "display_name": "Ball Lv2",
+      "library": 23263,
+      "fps": 20.0,
+      "frame_count": 6,
+      "canvas": [
+        321,
+        101
+      ],
+      "origin_pixels": [
+        159.36000061035156,
+        49.91999816894531
+      ]
+    },
+    "23263_blast_lv2": {
+      "display_name": "Blast Lv2",
+      "library": 23263,
+      "fps": 24.0,
+      "frame_count": 10,
+      "canvas": [
+        120,
+        120
+      ],
+      "origin_pixels": [
+        69.1199951171875,
+        60.15999221801758
+      ]
+    },
+    "23263_quake_2_blast": {
+      "display_name": "Quake 2 Blast",
+      "library": 23263,
+      "fps": 20.0,
+      "frame_count": 6,
+      "canvas": [
+        229,
+        57
+      ],
+      "origin_pixels": [
+        113.91999816894531,
+        14.079999923706055
+      ]
+    },
+    "23263_quake_2_mega": {
+      "display_name": "Quake 2 Mega",
+      "library": 23263,
+      "fps": 20.0,
+      "frame_count": 10,
+      "canvas": [
+        216,
+        202
+      ],
+      "origin_pixels": [
+        110.08000183105469,
+        33.920005798339844
+      ]
+    },
+    "23263_quake_2_pillar": {
+      "display_name": "Quake 2 Pillar",
+      "library": 23263,
+      "fps": 20.0,
+      "frame_count": 6,
+      "canvas": [
+        47,
+        271
+      ],
+      "origin_pixels": [
+        24.96000099182129,
+        133.75999450683594
+      ]
+    },
+    "23263_quake_2_trail": {
+      "display_name": "Quake 2 Trail",
+      "library": 23263,
+      "fps": 20.0,
+      "frame_count": 3,
+      "canvas": [
+        123,
+        286
+      ],
+      "origin_pixels": [
+        60.159996032714844,
+        143.99998474121094
+      ]
+    },
+    "23263_scream2": {
+      "display_name": "Scream2",
+      "library": 23263,
+      "fps": 20.0,
+      "frame_count": 13,
+      "canvas": [
+        196,
+        178
+      ],
+      "origin_pixels": [
+        93.43999481201172,
+        88.31999206542969
+      ]
+    },
+    "23263_scream2_base": {
+      "display_name": "Scream2 Base",
+      "library": 23263,
+      "fps": 15.0,
+      "frame_count": 10,
+      "canvas": [
+        262,
+        92
+      ],
+      "origin_pixels": [
+        130.55999755859375,
+        35.84000015258789
+      ]
+    },
+    "23263_shade_quake": {
+      "display_name": "Shade Quake",
+      "library": 23263,
+      "fps": 20.0,
+      "frame_count": 8,
+      "canvas": [
+        216,
+        201
+      ],
+      "origin_pixels": [
+        110.08000183105469,
+        33.920005798339844
+      ]
+    },
+    "23263_sharp_shadow_impact": {
+      "display_name": "Sharp Shadow Impact",
+      "library": 23263,
+      "fps": 20.0,
+      "frame_count": 5,
+      "canvas": [
+        216,
+        49
+      ],
+      "origin_pixels": [
+        107.5199966430664,
+        23.03999900817871
+      ]
+    },
+    "23262_ball_end": {
+      "display_name": "Ball End",
+      "library": 23262,
+      "fps": 24.0,
+      "frame_count": 3,
+      "canvas": [
+        206,
+        84
+      ],
+      "origin_pixels": [
+        72.0,
+        40.0
+      ]
+    },
+    "23262_impact": {
+      "display_name": "Impact",
+      "library": 23262,
+      "fps": 24.0,
+      "frame_count": 7,
+      "canvas": [
+        64,
+        64
+      ],
+      "origin_pixels": [
+        1.0,
+        1.0
+      ]
+    },
+    "23262_fireball_wall_impact": {
+      "display_name": "Fireball Wall Impact",
+      "library": 23262,
+      "fps": 30.0,
+      "frame_count": 7,
+      "canvas": [
+        151,
+        204
+      ],
+      "origin_pixels": [
+        129.0,
+        102.0
+      ]
+    },
+    "22801_scream_blast": {
+      "display_name": "Scream Blast",
+      "library": 22801,
+      "fps": 20.0,
+      "frame_count": 11,
+      "canvas": [
+        306,
+        262
+      ],
+      "origin_pixels": [
+        153.0,
+        131.0
+      ]
+    },
+    "21298_slam": {
+      "display_name": "Slam",
+      "library": 21298,
+      "fps": 18.0,
+      "frame_count": 6,
+      "canvas": [
+        756,
+        173
+      ],
+      "origin_pixels": [
+        378.0,
+        83.0
+      ]
+    },
+    "21298_slam_fast": {
+      "display_name": "Slam Fast",
+      "library": 21298,
+      "fps": 24.0,
+      "frame_count": 5,
+      "canvas": [
+        756,
+        173
+      ],
+      "origin_pixels": [
+        378.0,
+        83.0
+      ]
+    }
+  }
+}
